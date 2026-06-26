@@ -1,0 +1,7 @@
+venv/
+
+plans/
+.env
+__pycache__/
+
+.vscode/
